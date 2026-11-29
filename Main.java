@@ -10,7 +10,7 @@ public class Main extends JPanel {
     
     public Main() {
         setPreferredSize(new Dimension(1000, 600));
-        setBackground(new Color.GREEN);
+        setBackground(Color.GREEN);
     }
     
     @Override
