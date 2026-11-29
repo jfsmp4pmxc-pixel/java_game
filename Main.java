@@ -9,7 +9,7 @@ import java.io.File;
 public class Main extends JPanel {
     
     public Main() {
-        setPreferredSize(new Dimension(800, 600));
+        setPreferredSize(new Dimension(1000, 600));
         setBackground(new Color(30, 30, 40));
     }
     
@@ -33,6 +33,8 @@ public class Main extends JPanel {
     
     // ĐIỂM BẮT ĐẦU
     public static void main(String[] args) {
+        System.out.println("hello world!!!");
         createWindow(); //tạo cửa sổ game    
+        
     }
 }
