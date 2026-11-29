@@ -6,7 +6,7 @@ import javax.imageio.ImageIO;
 import java.io.File;
 
 
-public class Game extends JPanel {
+public class Main extends JPanel {
     
     public Game() {
         setPreferredSize(new Dimension(800, 600));
