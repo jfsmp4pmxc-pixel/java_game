@@ -25,7 +25,7 @@ public class Main extends JPanel {
         JFrame frame = new JFrame("(c) Twoo! Studio");
         frame.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
         Main main = new Main();
-        frame.add(game);
+        frame.add(main);
         frame.pack();
         frame.setLocationRelativeTo(null);
         frame.setVisible(true);
