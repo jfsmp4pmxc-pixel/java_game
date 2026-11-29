@@ -8,7 +8,7 @@ import java.io.File;
 
 public class Main extends JPanel {
     
-    public Game() {
+    public Main() {
         setPreferredSize(new Dimension(800, 600));
         setBackground(new Color(30, 30, 40));
     }
