@@ -31,8 +31,6 @@ public class Game extends JPanel {
         frame.setVisible(true);
     }
     
-    class
-    
     // ĐIỂM BẮT ĐẦU
     public static void main(String[] args) {
         createWindow(); //tạo cửa sổ game    
