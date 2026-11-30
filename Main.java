@@ -41,6 +41,16 @@ public class Main extends JPanel implements ActionListener, KeyListener {
         }
     }
     
+    @Override
+    public void keyReleased(KeyEvent e) {
+        //khi nhả phím
+    }
+    
+    @Override
+    public void keyTyped(KeyEvent e) {
+        //gõ ký tự
+    }
+    
     // ĐIỂM BẮT ĐẦU
     public static void main(String[] args) {
         System.out.println("hello world!!!");
