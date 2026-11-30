@@ -22,13 +22,6 @@ public class Main extends JPanel implements ActionListener, KeyListener {
         g.drawString("hello world!", x, y);
     }
     
-    @Override
-    public void keyPressed(KeyEvent e) 
-        if (e.getKeyCode() == KeyEvent.VK_W) {
-            y = y - 50;
-        }
-    }
-    
     //hàm khởi tạo cửa sổ
     static void createWindow() {
         JFrame frame = new JFrame("(c) Twoo! Studio");
@@ -38,6 +31,14 @@ public class Main extends JPanel implements ActionListener, KeyListener {
         frame.pack();
         frame.setLocationRelativeTo(null);
         frame.setVisible(true);
+    }
+    
+    //hàm nhận sự kiện bàn phím
+    @Override
+    public void keyPressed(KeyEvent e) {
+        if (e.getKeyCode() == KeyEvent.VK_W) {
+            y = y - 50;
+        }
     }
     
     // ĐIỂM BẮT ĐẦU
