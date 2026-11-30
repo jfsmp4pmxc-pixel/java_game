@@ -6,7 +6,9 @@ import javax.imageio.ImageIO;
 import java.io.File;
 
 
-public class Main extends JPanel {
+public class Main extends JPanel implements ActionListener, KeyListener {
+    int x = 100;
+    int y = 100;      
     
     public Main() {
         setPreferredSize(new Dimension(1000, 600));
@@ -17,7 +19,14 @@ public class Main extends JPanel {
     protected void paintComponent(Graphics g) {
         super.paintComponent(g);
         g.setColor(Color.WHITE);
-        g.drawString("hello world!", 100, 100);
+        g.drawString("hello world!", x, y);
+    }
+    
+    @Override
+    public void keyPressed(KeyEvent e) 
+        if (e.getKeyCode() == KeyEvent.VK_W) {
+            y = y - 50;
+        }
     }
     
     //hàm khởi tạo cửa sổ
