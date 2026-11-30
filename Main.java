@@ -33,6 +33,11 @@ public class Main extends JPanel implements ActionListener, KeyListener {
         frame.setVisible(true);
     }
     
+    @Override
+    public void actionPerformed(ActionEvent e) {
+        // code xử lý mỗi khi Timer tick
+    }
+    
     //hàm nhận sự kiện bàn phím
     @Override
     public void keyPressed(KeyEvent e) {
